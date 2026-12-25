@@ -1,0 +1,18 @@
+Leitor Guiado de Inglês - distribuído sob GPL-3.0 (ver LICENSE).
+
+Componentes incluídos
+- ONNX Runtime Web 1.18.0 (lib/ort*) - MIT - https://github.com/microsoft/onnxruntime
+- piper-wasm 1.0.0 (lib/piper_phonemize.*) - MIT - https://www.npmjs.com/package/@diffusionstudio/piper-wasm
+  Inclui eSpeak NG (GPL-3.0) - https://github.com/espeak-ng/espeak-ng
+- misaki.js - Apache-2.0 - https://github.com/sahilmahendrakar/paradee (alteração: removido "export")
+- Vocabulário do Kokoro-82M (lib/kokoro-vocab.json) - Apache-2.0
+
+Modelos baixados pelo usuário (não incluídos neste repositório)
+- Paradee-8M v1.3, de Sahil Mahendrakar (vozes af_heart, am_puck, bf_isabella, bm_fable, destiladas do Kokoro-82M)
+  Apache-2.0 (licenses/Apache-2.0.txt) - https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3
+- Whisper tiny.en, da OpenAI (conversão ONNX de onnx-community) - MIT (código e pesos originais; o Hugging Face indica Apache-2.0)
+  https://github.com/openai/whisper - https://huggingface.co/onnx-community/whisper-tiny.en
+- Whisper base.en, da OpenAI (conversão ONNX de onnx-community) - MIT (no Hugging Face: Apache-2.0)
+  https://huggingface.co/onnx-community/whisper-base.en
+- Distil-Whisper distil-small.en, da Hugging Face - MIT
+  https://github.com/huggingface/distil-whisper - https://huggingface.co/distil-whisper/distil-small.en

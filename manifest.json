@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Leitor Guiado de Inglês",
+  "version": "1.6.0",
+  "description": "Lê em voz alta, frase por frase, o texto em inglês selecionado.",
+  "permissions": ["activeTab", "scripting", "storage", "menus", "unlimitedStorage"],
+  "host_permissions": ["<all_urls>"],
+  "content_security_policy": { "extension_pages": "script-src 'self' 'wasm-unsafe-eval'" },
+  "content_scripts": [{ "matches": ["<all_urls>"], "js": ["botao.js"], "run_at": "document_idle" }],
+  "action": { "default_title": "Abrir/fechar Leitor Guiado" },
+  "background": { "scripts": ["comum.js", "background.js"] },
+  "browser_specific_settings": {
+    "gecko": { "id": "leitor-guiado@vitor.local", "data_collection_permissions": { "required": ["none"] } },
+    "gecko_android": {}
+  }
+}
